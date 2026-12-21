@@ -1,0 +1,19 @@
+# Dependencies (si un outillage Node est ajouté plus tard)
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+.history/*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
